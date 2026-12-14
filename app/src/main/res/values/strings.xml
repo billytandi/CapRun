@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">CapRun</string>
+    <string name="export_channel_name">Video Exports</string>
+    <string name="export_channel_desc">Progress and status notifications for CapRun HD exports.</string>
+</resources>

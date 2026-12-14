@@ -1,0 +1,3 @@
+-keep class com.garmin.fit.** { *; }
+-dontwarn com.garmin.fit.**
+-keepattributes *Annotation*, Signature

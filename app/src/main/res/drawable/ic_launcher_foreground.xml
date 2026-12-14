@@ -1,0 +1,16 @@
+<!-- Placeholder monogram launcher icon (CR) pending final branding approval (R-23) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#F4F4F5"
+        android:pathData="M48,38 L37,38 C31.5,38 28,41.8 28,48 L28,60 C28,66.2 31.5,70 37,70 L48,70 L48,63.5 L38.5,63.5 C36.2,63.5 35,62 35,59.5 L35,48.5 C35,46 36.2,44.5 38.5,44.5 L48,44.5 Z" />
+    <path
+        android:fillColor="#F4F4F5"
+        android:pathData="M54,38 L69.5,38 C75,38 78.5,41.2 78.5,46.8 C78.5,51.2 76.2,54.2 72.3,55.2 L79.5,70 L71.8,70 L65.5,56 L61,56 L61,70 L54,70 Z M61,44.2 L61,50 L68.5,50 C70.5,50 71.5,48.9 71.5,47.1 C71.5,45.3 70.5,44.2 68.5,44.2 Z" />
+    <path
+        android:fillColor="#FF5A1F"
+        android:pathData="M82,36 A4,4 0 1,1 81.99,36 Z" />
+</vector>
